@@ -2,7 +2,6 @@
 {
 	"$basetexture" "models\police_detekt/arms_black"
 	"$bumpmap" "models\police_detekt/arms_normal"
-	"$bumpmap" "null-bumpmap"
 	
 	"$phong" "1"
 	"$phongexponent" "12.0"
